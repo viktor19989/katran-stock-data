@@ -1,0 +1,1 @@
+# katran-stock-data
